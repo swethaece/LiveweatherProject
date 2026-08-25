@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/LiveweatherProject/static/css/main.e6c13ad2.css",
+    "main.js": "/LiveweatherProject/static/js/main.488e937d.js",
+    "static/js/453.4bba39a9.chunk.js": "/LiveweatherProject/static/js/453.4bba39a9.chunk.js",
+    "index.html": "/LiveweatherProject/index.html",
+    "main.e6c13ad2.css.map": "/LiveweatherProject/static/css/main.e6c13ad2.css.map",
+    "main.488e937d.js.map": "/LiveweatherProject/static/js/main.488e937d.js.map",
+    "453.4bba39a9.chunk.js.map": "/LiveweatherProject/static/js/453.4bba39a9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.488e937d.js"
+  ]
+}
